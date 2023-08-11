@@ -8,7 +8,7 @@
 8. [SpinLock](ObotchaApiUtil_Concurrent_SpinLock)
 9. [ThreadCachedPoolExecutor](ObotchaApiUtil_Concurrent_ThreadCachedPoolExecutor)
 10. [ThreadPoolExecutor](ObotchaApiUtil_Concurrent_ThreadPoolExecutor)
-11. [ThreadPriorityPoolExecutor](ObotchaApiUtil_Concurrent_ ThreadPriorityPoolExecutor)
+11. [ThreadPriorityPoolExecutor](ObotchaApiUtil_Concurrent_ThreadPriorityPoolExecutor)
 12. [ThreadScheduledPoolExecutor](ObotchaApiUtil_Concurrent_ThreadScheduledPoolExecutor)
 
 
