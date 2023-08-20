@@ -4,5 +4,6 @@
 int value = 100;
 Thread t1 = createThread([&value]() {  
     value = 1;  
-});  
+});
+t1->start();
 ```
