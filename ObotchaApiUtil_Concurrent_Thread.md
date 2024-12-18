@@ -19,10 +19,6 @@ public:
   void run() {
     ...//do some action
   }
-
-  bool isWake() {
-    return mIsWake;
-  }
 };
 
 auto my_thread = MyTest::New();
@@ -32,7 +28,6 @@ my_thread->start();
 ```
 DECLARE_CLASS(Run1) IMPLEMENTS(Runnable) {
 public:
-
   void run() {
       ...//do some action
   }
@@ -44,3 +39,24 @@ t->start();
 ```
 
 # How to wait a thread stop
+## 1. wait indefinitely
+```
+Thread t1 = Thread::New([&value]() {  
+    //do some actions
+});
+t1->start();
+...
+t1->join();
+```
+
+## 2. wait for specified time
+*example:wait 100ms,if ret is -1,it means wait timeout*
+```
+Thread t1 = Thread::New([&value]() {  
+    //do some actions
+});
+t1->start();
+...
+auto ret = t1->join(100); //wait 100ms
+```
+
