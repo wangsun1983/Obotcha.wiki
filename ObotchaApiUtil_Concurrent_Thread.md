@@ -38,7 +38,7 @@ Thread t = Thread::New(r1);
 t->start();
 ```
 
-# How to wait a thread stop
+# How to wait a thread until complete
 ## 1. wait indefinitely
 ```
 Thread t1 = Thread::New([&value]() {  
