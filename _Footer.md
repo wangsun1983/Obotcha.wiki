@@ -1,4 +1,6 @@
 # How to use Obotcha
+[Obotcha API Document](ObotchaApiDocument)
+
 ## 1.how to declare a class and create its instance.
 ```
 DECLARE_CLASS(SampleData) {
@@ -54,7 +56,5 @@ f->setValue(100);
 ```
 //TODO
 ```
-
-[Obotcha API Document](ObotchaApiDocument)
 
 
