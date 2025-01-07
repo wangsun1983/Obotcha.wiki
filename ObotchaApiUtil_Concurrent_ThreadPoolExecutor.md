@@ -15,7 +15,7 @@ t->submit([&value]() {
 value is 100
 ```
 
-# 2.Example (Use lambda to sumbit a task and get result)
+# 2.Example (Use class that implements Runnable to sumbit a task and get result)
 **Sample Code:**
 ```
 DECLARE_CLASS(MyResult) {
