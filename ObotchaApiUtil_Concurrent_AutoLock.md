@@ -1,4 +1,4 @@
-# 1.use auto lock to protect resource
+# 1.Use AutoLock to protect resource.
 ```
 xxxxx
 Mutex m = Mutex::New();
@@ -8,7 +8,7 @@ Mutex m = Mutex::New();
 } //lock will be released
 ```
 
-# 2.force to release autolock
+# 2.Force to release autolock.
 ```
 xxxxx
 Mutex m = Mutex::New();
