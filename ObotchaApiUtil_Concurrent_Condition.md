@@ -8,7 +8,7 @@ Thread t1 = Thread::New([&]{
     AutoLock l(mMutex);
     printf("t1 wait \n");
     c->wait(mMutex);
-    printf("t1 is waked \n");
+    printf("t1 is waked up \n");
 });
 t1->start();
 
